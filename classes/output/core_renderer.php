@@ -52,13 +52,13 @@ class core_renderer extends \theme_boost\output\core_renderer {
     }
 
     /**
-     * Favicon: solo la "C" de Campus, sin lockup ni texto (pix/campus-favicon.svg, propio del tema).
-     * No se usa pix/favicon.svg porque es la W de Brand y está bloqueada por brand.lock.json.
+     * Favicon: el icono de la app Campus (pix/campus-app.svg, oficial de Brand), no el de WillEdTech.
+     * Regla de Brand §6: el favicon de cada aplicación es su propio logo.
      *
      * @return \moodle_url
      */
     public function favicon(): \moodle_url {
-        return $this->image_url('campus-favicon', 'theme');
+        return $this->image_url('campus-app', 'theme');
     }
 
     /**

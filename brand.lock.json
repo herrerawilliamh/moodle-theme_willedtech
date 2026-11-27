@@ -2,9 +2,9 @@
   "app": "campus",
   "brand": {
     "repo": "willedtech/brand",
-    "version": "3.4.0",
-    "commit": "af635bcb242e87186a4175e79d726f0a56a20911",
-    "manifestSha256": "01ac2bd44df76eb31516e85d3a7fd2d272af39d6387325cee5b384ce320e3c7d"
+    "version": "3.6.1",
+    "commit": "7f65eb34cd5c4066c3ffb90c4c25578a98feb100",
+    "manifestSha256": "6bcd79d4a6dc57833ddd0ecd1fa90360012c54a1b0138293e42e71e75e3c891e"
   },
   "verifier": "tools/brand-verify.mjs",
   "files": [
@@ -24,9 +24,14 @@
       "sha256": "34a3d17b5c40da197937720cb02c69c6eb4753d8d0d71312799ee536e7c99404"
     },
     {
-      "from": "logo/favicon.svg",
-      "to": "pix/favicon.svg",
-      "sha256": "a9212f6a241c8fc22041ea4478b763b1936300db50437bde4fe7d5a6c54b587d"
+      "from": "products/campus/campus-vertical-negativo.svg",
+      "to": "pix/campus-vertical-negativo.svg",
+      "sha256": "a35a652d6deaabdebf78c740a577d0f74d58e4e1d97bade4647d23be3c25d59f"
+    },
+    {
+      "from": "products/campus/campus-app.svg",
+      "to": "pix/campus-app.svg",
+      "sha256": "155a63e36a94109e9bca92e57f47e8801ca8497aa0d6f01c82ed77110729d1b9"
     },
     {
       "from": "tokens/willedtech.css",
